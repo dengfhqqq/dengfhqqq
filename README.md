@@ -7,9 +7,11 @@
 
 ### <img src="./assets/devices.png" alt="" width="25" height="25" align="absmiddle"> 设备实测
 
-**[Mac mini M4 恢复手记](https://github.com/dengfhqqq/mac-mini-m4-dfu-restore-fedora)**　[排错速查](https://github.com/dengfhqqq/mac-mini-m4-dfu-restore-fedora#5-问题总表) · [操作步骤](https://github.com/dengfhqqq/mac-mini-m4-dfu-restore-fedora#8-可复用步骤sop)<br>没有第二台 Mac，我用 Fedora 笔记本做了两次 DFU 恢复。一次卡在传输途中，换根数据线就好了。
+**[极米 NEW Z6X · Root 与桌面实测](https://github.com/dengfhqqq/dengfhqqq/tree/main/notes/new-z6x)**　[应用下载与出处](https://github.com/dengfhqqq/dengfhqqq/tree/main/notes/new-z6x/tools)<br>重新开机后，Root 权限还在。系统默认桌面变回了极米，但主页键仍然回到 Aerial。
 
-**[极米 NEW Z6X 助手](https://github.com/dengfhqqq/xgimi-new-z6x-adb-helper)**　[下载 APK](https://github.com/dengfhqqq/xgimi-new-z6x-adb-helper/releases/latest) · [使用说明](https://github.com/dengfhqqq/xgimi-new-z6x-adb-helper/blob/main/docs/USAGE.md)<br>用投影仪遥控器查看无线 ADB 状态、启停服务、备份配置。仅适配特定的 Android 8 固件。
+**[极米 NEW Z6X · 无线 ADB 助手](https://github.com/dengfhqqq/xgimi-new-z6x-adb-helper)**　[下载 APK](https://github.com/dengfhqqq/xgimi-new-z6x-adb-helper/releases/latest) · [使用说明](https://github.com/dengfhqqq/xgimi-new-z6x-adb-helper/blob/main/docs/USAGE.md)<br>用投影仪遥控器查看无线 ADB 状态、启停服务、备份配置。仅适配特定的 Android 8 固件。
+
+**[Mac mini M4 恢复手记](https://github.com/dengfhqqq/mac-mini-m4-dfu-restore-fedora)**　[排错速查](https://github.com/dengfhqqq/mac-mini-m4-dfu-restore-fedora#5-问题总表) · [操作步骤](https://github.com/dengfhqqq/mac-mini-m4-dfu-restore-fedora#8-可复用步骤sop)<br>没有第二台 Mac，我用 Fedora 笔记本做了两次 DFU 恢复。一次卡在传输途中，换根数据线就好了。
 
 ### <img src="./assets/server.png" alt="" width="25" height="25" align="absmiddle"> 自托管与 AI
 
